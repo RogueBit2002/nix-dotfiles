@@ -1,0 +1,18 @@
+Things I need to manage:
+
+* Hyprland tiling style & behaviour
+* Hyprland input
+* Default shortcuts
+* Applications
+* Run menu
+* Run menu shortcut
+* AGS loading
+* AGS autostart
+* AGS restart
+* Wallpaper restart
+* Cursor
+
+
+/applications
+/de/default.nix
+/de/

@@ -1,0 +1,92 @@
+// https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-24/gtk/theme/Adwaita/_colors-public.scss
+
+window.topbar {
+    /*background: transparent;*/
+    font-weight: bold;
+
+
+    centerbox > box
+    {
+        $border-radius: 10px;
+
+        background-color: rgba(10,10,10, 0.5);
+        border-color: rgb(75, 75, 75);
+        border-width: 1.5px;
+
+        padding: 3px;
+        margin:0;
+
+        &:nth-child(1)
+        {
+            /* up right down left */
+            border-style: none solid solid none;
+            border-bottom-right-radius: $border-radius;
+        }
+
+        &:nth-child(2)
+        {
+            padding-left: 8px;
+            padding-right: 8px;
+
+
+            border-style: none solid solid solid;
+
+            border-bottom-left-radius: $border-radius;
+            border-bottom-right-radius: $border-radius;
+        }
+
+        &:nth-child(3)
+        {
+            border-style: none none solid solid;
+            border-bottom-left-radius: $border-radius;
+        }
+    }
+
+    
+    
+    .workspace-handle
+    {
+        $color: #f5c56b;
+        padding: 0;
+        margin: 0;
+
+        margin-left: 5px;
+        margin-right: 5px;
+
+        background:transparent;
+        box-shadow: none;
+
+        
+        border-radius: 100%;
+        border-width: 2.5px; /* 2.5px */
+        border-color: rgba(0,0,0,0);
+        border-style: solid;
+
+
+        min-width: 22px; /* 25px */
+        min-height: 22px;
+
+        transition: 0.1s;
+
+        &.focused
+        {
+            border-color: $color;
+        }
+
+        box
+        {
+            margin: 6px; /* 6.5px */
+            padding: 0;
+            border-radius: 100%;
+            border-style: solid;
+            border-width: 2px; /* 2.5px */
+            border-color: $color;
+            background: transparent;
+        }
+
+        &.clients box
+        {
+            background-color: $color;
+        }
+    }
+}
